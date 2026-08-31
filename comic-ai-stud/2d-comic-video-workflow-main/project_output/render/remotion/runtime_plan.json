@@ -1,0 +1,291 @@
+{
+  "version": 2,
+  "render": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "plan_path": "project_output/plans/motion_plan.json",
+  "assets_root": "project_output/assets",
+  "shots": [
+    {
+      "shot_id": "shot_001",
+      "panel_id": "p001_page_001_png_panel_001",
+      "source_image": "project_output/panels/crops/p001_page_001_png_panel_001.png",
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "layer_manifest": "project_output/assets/shot_001/layer_manifest.json",
+      "primitive": "camera_push",
+      "duration_frames": 96,
+      "camera_motion": {
+        "type": "slow_push_in",
+        "start_scale": 1,
+        "end_scale": 1.18,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": -112,
+          "y": -24
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_002",
+      "panel_id": "p001_page_001_png_panel_002",
+      "source_image": "project_output/panels/crops/p001_page_001_png_panel_002.png",
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "layer_manifest": "project_output/assets/shot_002/layer_manifest.json",
+      "primitive": "camera_pan",
+      "duration_frames": 84,
+      "camera_motion": {
+        "type": "pan_right",
+        "start_scale": 1,
+        "end_scale": 1.1,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": 128,
+          "y": 0
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_003",
+      "panel_id": "p001_page_001_png_panel_003",
+      "source_image": "project_output/panels/crops/p001_page_001_png_panel_003.png",
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "layer_manifest": "project_output/assets/shot_003/layer_manifest.json",
+      "primitive": "camera_zoom",
+      "duration_frames": 96,
+      "camera_motion": {
+        "type": "zoom_out",
+        "start_scale": 1,
+        "end_scale": 1.16,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": 0,
+          "y": -96
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_004",
+      "panel_id": "p002_page_002_png_panel_001",
+      "source_image": "project_output/panels/crops/p002_page_002_png_panel_001.png",
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "layer_manifest": "project_output/assets/shot_004/layer_manifest.json",
+      "primitive": "camera_push",
+      "duration_frames": 84,
+      "camera_motion": {
+        "type": "slow_push_in",
+        "start_scale": 1,
+        "end_scale": 1.18,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": 104,
+          "y": 40
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_005",
+      "panel_id": "p002_page_002_png_panel_002",
+      "source_image": "project_output/panels/crops/p002_page_002_png_panel_002.png",
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "layer_manifest": "project_output/assets/shot_005/layer_manifest.json",
+      "primitive": "camera_pan",
+      "duration_frames": 96,
+      "camera_motion": {
+        "type": "pan_left",
+        "start_scale": 1,
+        "end_scale": 1.1,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": -144,
+          "y": 20
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_006",
+      "panel_id": "p002_page_002_png_panel_003",
+      "source_image": "project_output/panels/crops/p002_page_002_png_panel_003.png",
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "layer_manifest": "project_output/assets/shot_006/layer_manifest.json",
+      "primitive": "camera_zoom",
+      "duration_frames": 84,
+      "camera_motion": {
+        "type": "zoom_out",
+        "start_scale": 1,
+        "end_scale": 1.16,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": 80,
+          "y": -56
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_007",
+      "panel_id": "p003_page_003_png_panel_001",
+      "source_image": "project_output/panels/crops/p003_page_003_png_panel_001.png",
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "layer_manifest": "project_output/assets/shot_007/layer_manifest.json",
+      "primitive": "camera_push",
+      "duration_frames": 96,
+      "camera_motion": {
+        "type": "slow_push_in",
+        "start_scale": 1,
+        "end_scale": 1.18,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": -112,
+          "y": -24
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_008",
+      "panel_id": "p003_page_003_png_panel_002",
+      "source_image": "project_output/panels/crops/p003_page_003_png_panel_002.png",
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "layer_manifest": "project_output/assets/shot_008/layer_manifest.json",
+      "primitive": "camera_pan",
+      "duration_frames": 84,
+      "camera_motion": {
+        "type": "pan_right",
+        "start_scale": 1,
+        "end_scale": 1.1,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": 128,
+          "y": 0
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_009",
+      "panel_id": "p003_page_003_png_panel_003",
+      "source_image": "project_output/panels/crops/p003_page_003_png_panel_003.png",
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "layer_manifest": "project_output/assets/shot_009/layer_manifest.json",
+      "primitive": "camera_zoom",
+      "duration_frames": 96,
+      "camera_motion": {
+        "type": "zoom_out",
+        "start_scale": 1,
+        "end_scale": 1.16,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": 0,
+          "y": -96
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "defer_layer_refinement": true
+    }
+  ]
+}

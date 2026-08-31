@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "shot_id": "shot_001",
+  "source_image": "project_output/assets/shot_001/source.png",
+  "layers": [
+    {
+      "layer_id": "full_frame_fallback",
+      "source": "source.png",
+      "role": "base_plate",
+      "opacity": 1
+    }
+  ],
+  "defer_layer_refinement": true,
+  "notes": [
+    "自动分层未执行，使用整张源图作为保守回退层。",
+    "后续可由人工或视觉模型补充分层 mask 与局部动效绑定。"
+  ]
+}

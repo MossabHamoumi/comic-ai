@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+*.log
+.DS_Store
+comic-ai-stud/**/node_modules/
+comic-ai-stud/**/dist/
+comic-ai-stud/**/build/
+reference/**/node_modules/
