@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "generated_at": "2026-08-31T20:43:02.545Z",
+  "analysis_plan": "project_output/plans/analysis_plan.json",
+  "output_plan": "project_output/plans/motion_plan.json",
+  "corrections": [],
+  "errors": [],
+  "summary": {
+    "input_shots": 9,
+    "output_shots": 9,
+    "corrections": 0,
+    "errors": 0
+  },
+  "planner": {
+    "provider": "mock",
+    "requested_provider": "mock",
+    "model": null,
+    "fallback": false,
+    "reason": null
+  }
+}

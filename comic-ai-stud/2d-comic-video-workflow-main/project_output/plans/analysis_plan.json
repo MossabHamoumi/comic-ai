@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "kind": "analysis_plan",
+  "provider": "mock_deterministic_v1",
+  "planning_input": "project_output/panels/panel_pack.json",
+  "shots": [
+    {
+      "panel_id": "p001_page_001_png_panel_001",
+      "intent": "establish panel action",
+      "tempo": "steady",
+      "duration_seconds": 4,
+      "primitive_hints": [
+        {
+          "primitive": "camera_push",
+          "scale": 1.18,
+          "pan": {
+            "x": -112,
+            "y": -24
+          },
+          "easing": "ease_in_out"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "panel_id": "p001_page_001_png_panel_002",
+      "intent": "guide attention through panel",
+      "tempo": "quick",
+      "duration_seconds": 3.5,
+      "primitive_hints": [
+        {
+          "primitive": "camera_pan",
+          "scale": 1.1,
+          "pan": {
+            "x": 128,
+            "y": 0
+          },
+          "easing": "ease_in_out"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "panel_id": "p001_page_001_png_panel_003",
+      "intent": "guide attention through panel",
+      "tempo": "slow",
+      "duration_seconds": 4,
+      "primitive_hints": [
+        {
+          "primitive": "camera_zoom",
+          "scale": 1.16,
+          "pan": {
+            "x": 0,
+            "y": -96
+          },
+          "easing": "ease_in_out"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "panel_id": "p002_page_002_png_panel_001",
+      "intent": "establish panel action",
+      "tempo": "steady",
+      "duration_seconds": 3.5,
+      "primitive_hints": [
+        {
+          "primitive": "camera_push",
+          "scale": 1.18,
+          "pan": {
+            "x": 104,
+            "y": 40
+          },
+          "easing": "ease_in_out"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "panel_id": "p002_page_002_png_panel_002",
+      "intent": "guide attention through panel",
+      "tempo": "quick",
+      "duration_seconds": 4,
+      "primitive_hints": [
+        {
+          "primitive": "camera_pan",
+          "scale": 1.1,
+          "pan": {
+            "x": -144,
+            "y": 20
+          },
+          "easing": "ease_in_out"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "panel_id": "p002_page_002_png_panel_003",
+      "intent": "guide attention through panel",
+      "tempo": "slow",
+      "duration_seconds": 3.5,
+      "primitive_hints": [
+        {
+          "primitive": "camera_zoom",
+          "scale": 1.16,
+          "pan": {
+            "x": 80,
+            "y": -56
+          },
+          "easing": "ease_in_out"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "panel_id": "p003_page_003_png_panel_001",
+      "intent": "establish panel action",
+      "tempo": "steady",
+      "duration_seconds": 4,
+      "primitive_hints": [
+        {
+          "primitive": "camera_push",
+          "scale": 1.18,
+          "pan": {
+            "x": -112,
+            "y": -24
+          },
+          "easing": "ease_in_out"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "panel_id": "p003_page_003_png_panel_002",
+      "intent": "guide attention through panel",
+      "tempo": "quick",
+      "duration_seconds": 3.5,
+      "primitive_hints": [
+        {
+          "primitive": "camera_pan",
+          "scale": 1.1,
+          "pan": {
+            "x": 128,
+            "y": 0
+          },
+          "easing": "ease_in_out"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "panel_id": "p003_page_003_png_panel_003",
+      "intent": "guide attention through panel",
+      "tempo": "slow",
+      "duration_seconds": 4,
+      "primitive_hints": [
+        {
+          "primitive": "camera_zoom",
+          "scale": 1.16,
+          "pan": {
+            "x": 0,
+            "y": -96
+          },
+          "easing": "ease_in_out"
+        }
+      ],
+      "review_flags": []
+    }
+  ]
+}

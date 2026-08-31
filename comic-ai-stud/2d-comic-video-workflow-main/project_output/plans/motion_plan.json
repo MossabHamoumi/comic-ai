@@ -1,0 +1,692 @@
+{
+  "version": 2,
+  "generated_at": "2026-08-31T20:43:02.546Z",
+  "render": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "source_root": "input/pages",
+  "output_root": "project_output",
+  "panel_pack": "project_output/panels/panel_pack.json",
+  "pages": [
+    {
+      "page_id": "p001_page_001_png",
+      "source_image": "input/pages/page_001.png",
+      "width": 1200,
+      "height": 720,
+      "page_index": 1
+    },
+    {
+      "page_id": "p002_page_002_png",
+      "source_image": "input/pages/page_002.png",
+      "width": 1200,
+      "height": 720,
+      "page_index": 2
+    },
+    {
+      "page_id": "p003_page_003_png",
+      "source_image": "input/pages/page_003.png",
+      "width": 1200,
+      "height": 720,
+      "page_index": 3
+    }
+  ],
+  "panels": [
+    {
+      "panel_id": "p001_page_001_png_panel_001",
+      "page_id": "p001_page_001_png",
+      "source_image": "input/pages/page_001.png",
+      "crop_asset": "project_output/panels/crops/p001_page_001_png_panel_001.png",
+      "bbox_px": {
+        "x": 72,
+        "y": 68,
+        "width": 470,
+        "height": 392
+      },
+      "bbox_pct": {
+        "x": 0.06,
+        "y": 0.094444,
+        "width": 0.391667,
+        "height": 0.544444
+      },
+      "reading_order": 1,
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "confidence": 0.82,
+      "detection_method": "deterministic_sample_grid_v1",
+      "review_flags": [],
+      "needs_manual_review": false
+    },
+    {
+      "panel_id": "p001_page_001_png_panel_002",
+      "page_id": "p001_page_001_png",
+      "source_image": "input/pages/page_001.png",
+      "crop_asset": "project_output/panels/crops/p001_page_001_png_panel_002.png",
+      "bbox_px": {
+        "x": 586,
+        "y": 68,
+        "width": 470,
+        "height": 392
+      },
+      "bbox_pct": {
+        "x": 0.488333,
+        "y": 0.094444,
+        "width": 0.391667,
+        "height": 0.544444
+      },
+      "reading_order": 2,
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "confidence": 0.82,
+      "detection_method": "deterministic_sample_grid_v1",
+      "review_flags": [],
+      "needs_manual_review": false
+    },
+    {
+      "panel_id": "p001_page_001_png_panel_003",
+      "page_id": "p001_page_001_png",
+      "source_image": "input/pages/page_001.png",
+      "crop_asset": "project_output/panels/crops/p001_page_001_png_panel_003.png",
+      "bbox_px": {
+        "x": 72,
+        "y": 502,
+        "width": 984,
+        "height": 178
+      },
+      "bbox_pct": {
+        "x": 0.06,
+        "y": 0.697222,
+        "width": 0.82,
+        "height": 0.247222
+      },
+      "reading_order": 3,
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "confidence": 0.82,
+      "detection_method": "deterministic_sample_grid_v1",
+      "review_flags": [],
+      "needs_manual_review": false
+    },
+    {
+      "panel_id": "p002_page_002_png_panel_001",
+      "page_id": "p002_page_002_png",
+      "source_image": "input/pages/page_002.png",
+      "crop_asset": "project_output/panels/crops/p002_page_002_png_panel_001.png",
+      "bbox_px": {
+        "x": 72,
+        "y": 68,
+        "width": 470,
+        "height": 392
+      },
+      "bbox_pct": {
+        "x": 0.06,
+        "y": 0.094444,
+        "width": 0.391667,
+        "height": 0.544444
+      },
+      "reading_order": 4,
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "confidence": 0.82,
+      "detection_method": "deterministic_sample_grid_v1",
+      "review_flags": [],
+      "needs_manual_review": false
+    },
+    {
+      "panel_id": "p002_page_002_png_panel_002",
+      "page_id": "p002_page_002_png",
+      "source_image": "input/pages/page_002.png",
+      "crop_asset": "project_output/panels/crops/p002_page_002_png_panel_002.png",
+      "bbox_px": {
+        "x": 586,
+        "y": 68,
+        "width": 470,
+        "height": 392
+      },
+      "bbox_pct": {
+        "x": 0.488333,
+        "y": 0.094444,
+        "width": 0.391667,
+        "height": 0.544444
+      },
+      "reading_order": 5,
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "confidence": 0.82,
+      "detection_method": "deterministic_sample_grid_v1",
+      "review_flags": [],
+      "needs_manual_review": false
+    },
+    {
+      "panel_id": "p002_page_002_png_panel_003",
+      "page_id": "p002_page_002_png",
+      "source_image": "input/pages/page_002.png",
+      "crop_asset": "project_output/panels/crops/p002_page_002_png_panel_003.png",
+      "bbox_px": {
+        "x": 72,
+        "y": 502,
+        "width": 984,
+        "height": 178
+      },
+      "bbox_pct": {
+        "x": 0.06,
+        "y": 0.697222,
+        "width": 0.82,
+        "height": 0.247222
+      },
+      "reading_order": 6,
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "confidence": 0.82,
+      "detection_method": "deterministic_sample_grid_v1",
+      "review_flags": [],
+      "needs_manual_review": false
+    },
+    {
+      "panel_id": "p003_page_003_png_panel_001",
+      "page_id": "p003_page_003_png",
+      "source_image": "input/pages/page_003.png",
+      "crop_asset": "project_output/panels/crops/p003_page_003_png_panel_001.png",
+      "bbox_px": {
+        "x": 72,
+        "y": 68,
+        "width": 470,
+        "height": 392
+      },
+      "bbox_pct": {
+        "x": 0.06,
+        "y": 0.094444,
+        "width": 0.391667,
+        "height": 0.544444
+      },
+      "reading_order": 7,
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "confidence": 0.82,
+      "detection_method": "deterministic_sample_grid_v1",
+      "review_flags": [],
+      "needs_manual_review": false
+    },
+    {
+      "panel_id": "p003_page_003_png_panel_002",
+      "page_id": "p003_page_003_png",
+      "source_image": "input/pages/page_003.png",
+      "crop_asset": "project_output/panels/crops/p003_page_003_png_panel_002.png",
+      "bbox_px": {
+        "x": 586,
+        "y": 68,
+        "width": 470,
+        "height": 392
+      },
+      "bbox_pct": {
+        "x": 0.488333,
+        "y": 0.094444,
+        "width": 0.391667,
+        "height": 0.544444
+      },
+      "reading_order": 8,
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "confidence": 0.82,
+      "detection_method": "deterministic_sample_grid_v1",
+      "review_flags": [],
+      "needs_manual_review": false
+    },
+    {
+      "panel_id": "p003_page_003_png_panel_003",
+      "page_id": "p003_page_003_png",
+      "source_image": "input/pages/page_003.png",
+      "crop_asset": "project_output/panels/crops/p003_page_003_png_panel_003.png",
+      "bbox_px": {
+        "x": 72,
+        "y": 502,
+        "width": 984,
+        "height": 178
+      },
+      "bbox_pct": {
+        "x": 0.06,
+        "y": 0.697222,
+        "width": 0.82,
+        "height": 0.247222
+      },
+      "reading_order": 9,
+      "safe_frame": {
+        "x_pct": 0.08,
+        "y_pct": 0.08,
+        "width_pct": 0.84,
+        "height_pct": 0.84
+      },
+      "confidence": 0.82,
+      "detection_method": "deterministic_sample_grid_v1",
+      "review_flags": [],
+      "needs_manual_review": false
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot_001",
+      "panel_id": "p001_page_001_png_panel_001",
+      "source_image": "project_output/panels/crops/p001_page_001_png_panel_001.png",
+      "primitive": "camera_push",
+      "intent": "establish panel action",
+      "tempo": "steady",
+      "duration_sec": 4,
+      "duration_frames": 96,
+      "main_subject": "establish panel action",
+      "camera_motion": {
+        "type": "slow_push_in",
+        "start_scale": 1,
+        "end_scale": 1.18,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": -112,
+          "y": -24
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "layer_plan": [
+        "full_frame_fallback",
+        "foreground_focus",
+        "effects_overlay"
+      ],
+      "risk": "low",
+      "manual_review_required": false,
+      "review_flags": [],
+      "review_metadata": {
+        "suggested_rating": "auto_pass_pending_visual_review",
+        "main_issues": [],
+        "recommended_fix": "Visual review before final render.",
+        "can_enter_final": true,
+        "manual_retouch_required": false
+      },
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_002",
+      "panel_id": "p001_page_001_png_panel_002",
+      "source_image": "project_output/panels/crops/p001_page_001_png_panel_002.png",
+      "primitive": "camera_pan",
+      "intent": "guide attention through panel",
+      "tempo": "quick",
+      "duration_sec": 3.5,
+      "duration_frames": 84,
+      "main_subject": "guide attention through panel",
+      "camera_motion": {
+        "type": "pan_right",
+        "start_scale": 1,
+        "end_scale": 1.1,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": 128,
+          "y": 0
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "layer_plan": [
+        "full_frame_fallback",
+        "foreground_focus",
+        "effects_overlay"
+      ],
+      "risk": "low",
+      "manual_review_required": false,
+      "review_flags": [],
+      "review_metadata": {
+        "suggested_rating": "auto_pass_pending_visual_review",
+        "main_issues": [],
+        "recommended_fix": "Visual review before final render.",
+        "can_enter_final": true,
+        "manual_retouch_required": false
+      },
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_003",
+      "panel_id": "p001_page_001_png_panel_003",
+      "source_image": "project_output/panels/crops/p001_page_001_png_panel_003.png",
+      "primitive": "camera_zoom",
+      "intent": "guide attention through panel",
+      "tempo": "slow",
+      "duration_sec": 4,
+      "duration_frames": 96,
+      "main_subject": "guide attention through panel",
+      "camera_motion": {
+        "type": "zoom_out",
+        "start_scale": 1,
+        "end_scale": 1.16,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": 0,
+          "y": -96
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "layer_plan": [
+        "full_frame_fallback",
+        "foreground_focus",
+        "effects_overlay"
+      ],
+      "risk": "low",
+      "manual_review_required": false,
+      "review_flags": [],
+      "review_metadata": {
+        "suggested_rating": "auto_pass_pending_visual_review",
+        "main_issues": [],
+        "recommended_fix": "Visual review before final render.",
+        "can_enter_final": true,
+        "manual_retouch_required": false
+      },
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_004",
+      "panel_id": "p002_page_002_png_panel_001",
+      "source_image": "project_output/panels/crops/p002_page_002_png_panel_001.png",
+      "primitive": "camera_push",
+      "intent": "establish panel action",
+      "tempo": "steady",
+      "duration_sec": 3.5,
+      "duration_frames": 84,
+      "main_subject": "establish panel action",
+      "camera_motion": {
+        "type": "slow_push_in",
+        "start_scale": 1,
+        "end_scale": 1.18,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": 104,
+          "y": 40
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "layer_plan": [
+        "full_frame_fallback",
+        "foreground_focus",
+        "effects_overlay"
+      ],
+      "risk": "low",
+      "manual_review_required": false,
+      "review_flags": [],
+      "review_metadata": {
+        "suggested_rating": "auto_pass_pending_visual_review",
+        "main_issues": [],
+        "recommended_fix": "Visual review before final render.",
+        "can_enter_final": true,
+        "manual_retouch_required": false
+      },
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_005",
+      "panel_id": "p002_page_002_png_panel_002",
+      "source_image": "project_output/panels/crops/p002_page_002_png_panel_002.png",
+      "primitive": "camera_pan",
+      "intent": "guide attention through panel",
+      "tempo": "quick",
+      "duration_sec": 4,
+      "duration_frames": 96,
+      "main_subject": "guide attention through panel",
+      "camera_motion": {
+        "type": "pan_left",
+        "start_scale": 1,
+        "end_scale": 1.1,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": -144,
+          "y": 20
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "layer_plan": [
+        "full_frame_fallback",
+        "foreground_focus",
+        "effects_overlay"
+      ],
+      "risk": "low",
+      "manual_review_required": false,
+      "review_flags": [],
+      "review_metadata": {
+        "suggested_rating": "auto_pass_pending_visual_review",
+        "main_issues": [],
+        "recommended_fix": "Visual review before final render.",
+        "can_enter_final": true,
+        "manual_retouch_required": false
+      },
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_006",
+      "panel_id": "p002_page_002_png_panel_003",
+      "source_image": "project_output/panels/crops/p002_page_002_png_panel_003.png",
+      "primitive": "camera_zoom",
+      "intent": "guide attention through panel",
+      "tempo": "slow",
+      "duration_sec": 3.5,
+      "duration_frames": 84,
+      "main_subject": "guide attention through panel",
+      "camera_motion": {
+        "type": "zoom_out",
+        "start_scale": 1,
+        "end_scale": 1.16,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": 80,
+          "y": -56
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "layer_plan": [
+        "full_frame_fallback",
+        "foreground_focus",
+        "effects_overlay"
+      ],
+      "risk": "low",
+      "manual_review_required": false,
+      "review_flags": [],
+      "review_metadata": {
+        "suggested_rating": "auto_pass_pending_visual_review",
+        "main_issues": [],
+        "recommended_fix": "Visual review before final render.",
+        "can_enter_final": true,
+        "manual_retouch_required": false
+      },
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_007",
+      "panel_id": "p003_page_003_png_panel_001",
+      "source_image": "project_output/panels/crops/p003_page_003_png_panel_001.png",
+      "primitive": "camera_push",
+      "intent": "establish panel action",
+      "tempo": "steady",
+      "duration_sec": 4,
+      "duration_frames": 96,
+      "main_subject": "establish panel action",
+      "camera_motion": {
+        "type": "slow_push_in",
+        "start_scale": 1,
+        "end_scale": 1.18,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": -112,
+          "y": -24
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "layer_plan": [
+        "full_frame_fallback",
+        "foreground_focus",
+        "effects_overlay"
+      ],
+      "risk": "low",
+      "manual_review_required": false,
+      "review_flags": [],
+      "review_metadata": {
+        "suggested_rating": "auto_pass_pending_visual_review",
+        "main_issues": [],
+        "recommended_fix": "Visual review before final render.",
+        "can_enter_final": true,
+        "manual_retouch_required": false
+      },
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_008",
+      "panel_id": "p003_page_003_png_panel_002",
+      "source_image": "project_output/panels/crops/p003_page_003_png_panel_002.png",
+      "primitive": "camera_pan",
+      "intent": "guide attention through panel",
+      "tempo": "quick",
+      "duration_sec": 3.5,
+      "duration_frames": 84,
+      "main_subject": "guide attention through panel",
+      "camera_motion": {
+        "type": "pan_right",
+        "start_scale": 1,
+        "end_scale": 1.1,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": 128,
+          "y": 0
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "layer_plan": [
+        "full_frame_fallback",
+        "foreground_focus",
+        "effects_overlay"
+      ],
+      "risk": "low",
+      "manual_review_required": false,
+      "review_flags": [],
+      "review_metadata": {
+        "suggested_rating": "auto_pass_pending_visual_review",
+        "main_issues": [],
+        "recommended_fix": "Visual review before final render.",
+        "can_enter_final": true,
+        "manual_retouch_required": false
+      },
+      "defer_layer_refinement": true
+    },
+    {
+      "shot_id": "shot_009",
+      "panel_id": "p003_page_003_png_panel_003",
+      "source_image": "project_output/panels/crops/p003_page_003_png_panel_003.png",
+      "primitive": "camera_zoom",
+      "intent": "guide attention through panel",
+      "tempo": "slow",
+      "duration_sec": 4,
+      "duration_frames": 96,
+      "main_subject": "guide attention through panel",
+      "camera_motion": {
+        "type": "zoom_out",
+        "start_scale": 1,
+        "end_scale": 1.16,
+        "start_position": {
+          "x": 0,
+          "y": 0
+        },
+        "end_position": {
+          "x": 0,
+          "y": -96
+        },
+        "easing": "ease_in_out"
+      },
+      "local_motion": [],
+      "effects": [],
+      "layer_plan": [
+        "full_frame_fallback",
+        "foreground_focus",
+        "effects_overlay"
+      ],
+      "risk": "low",
+      "manual_review_required": false,
+      "review_flags": [],
+      "review_metadata": {
+        "suggested_rating": "auto_pass_pending_visual_review",
+        "main_issues": [],
+        "recommended_fix": "Visual review before final render.",
+        "can_enter_final": true,
+        "manual_retouch_required": false
+      },
+      "defer_layer_refinement": true
+    }
+  ],
+  "audio": {
+    "tracks": [],
+    "narration": null
+  },
+  "review_flags": []
+}
